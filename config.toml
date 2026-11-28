@@ -1,0 +1,29 @@
+# herdr config — shift-free prefix bindings
+# Location (WSL): ~/.config/herdr/config.toml
+# If you already have a config.toml, merge this [keys] section into it.
+# After saving: Ctrl+B, Q to detach, then run `herdr` again
+# (or Ctrl+B, Ctrl+R once reload_config below is active).
+
+[keys]
+# Help (was prefix+?)
+help = "prefix+i"
+
+# Workspaces
+new_workspace    = "prefix+a"        # was prefix+shift+n
+rename_workspace = "prefix+m"        # was prefix+shift+w
+close_workspace  = "prefix+d"        # was prefix+shift+d
+new_worktree     = "prefix+f"        # was prefix+shift+g
+
+# Tabs
+rename_tab = "prefix+t"              # was prefix+shift+t
+close_tab  = "prefix+u"              # was prefix+shift+x
+
+# Panes
+rename_pane     = "prefix+y"         # was prefix+shift+p
+swap_pane_left  = "prefix+left"      # was prefix+shift+h
+swap_pane_down  = "prefix+down"      # was prefix+shift+j
+swap_pane_up    = "prefix+up"        # was prefix+shift+k
+swap_pane_right = "prefix+right"     # was prefix+shift+l
+
+# Config
+reload_config = "prefix+ctrl+r"      # was prefix+shift+r
